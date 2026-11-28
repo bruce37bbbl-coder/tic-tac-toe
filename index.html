@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game">
+        <h1>TIC TAC TOE</h1>
+
+<div class="room-controls">
+
+    <button id="createRoom">
+        Create Room
+    </button>
+
+    <p>Your Room ID:</p>
+
+    <h2 id="roomId">Not connected</h2>
+
+    <input
+        type="text"
+        id="joinRoomInput"
+        placeholder="Enter Room ID"
+    >
+
+    <button id="joinRoom">
+        Join Room
+    </button>
+
+    <p id="roomStatus">Create or join a room</p>
+
+</div>
+
+        <h3 id="status">Player X's Turn</h3>
+
+        <div class="board">
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+        </div>
+
+        <button id="restart">Restart Game</button>
+    </div>
+
+    
+<!-- Firebase Libraries -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+
+<!-- Our Firebase Connection -->
+<script src="firebase.js"></script>
+
+<!-- Our Game -->
+<script src="script.js"></script>
+
+</body>
+</html>
+
